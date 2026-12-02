@@ -1,0 +1,35 @@
+{
+    "interface": {
+        "displayName": "RepoContext",
+        "shortDescription": "Docs-first repository context",
+        "longDescription": "Build sufficient, evidence-backed documentation for Documentation-Driven Development. Load only task-relevant contracts and keep documentation and implementation aligned. No external services required.",
+        "category": "Developer Tools",
+        "capabilities": [
+            "Interactive"
+        ],
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg",
+        "defaultPrompt": [
+            "Build DDD-ready documentation for my uploaded repository.",
+            "Load a compact context from my documented repository.",
+            "Synchronize project documentation with my latest source changes."
+        ],
+        "developerName": "Karen"
+    },
+    "name": "repocontext",
+    "version": "0.6.0",
+    "description": "Documentation-Driven Development and repository context engineering for AI coding agents.",
+    "author": {
+        "name": "Karen"
+    },
+    "keywords": [
+        "documentation",
+        "context-engineering",
+        "codebase",
+        "repository",
+        "docs-first",
+        "token-efficiency"
+    ],
+    "skills": "./skills",
+    "license": "AGPL-3.0-or-later"
+}
