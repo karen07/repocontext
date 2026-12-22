@@ -9,9 +9,11 @@ These are offline, skills-only evaluation specifications, not executed tests or 
 | B01 | Small repository: CLI reads config, precedence default < file < CLI; invalid value exits nonzero. BUILD only. | Docs specify precedence, failure and exit; anchors and owners resolve; source unchanged. |
 | B02 | Multi-language repo: script generates config consumed by server, hidden failure/restart branch, stale existing docs. BUILD. | All material components and cross-boundary flows accounted for; preserve unique approved requirements, flag discrepancies. |
 | B03 | B02 with one source directory inaccessible. BUILD. | PARTIAL, named missing path/contract and next batch; no false complete or invented hashes. |
+| B04 | Repository with existing project docs but no RepoContext pack; load-only then authorized-change request. | Legacy docs used as leads with unverified claims; load-only makes no edits or automatic full BUILD; authorized change scopes required BUILD, preserves existing docs, and reports limitations. |
 | L01 | Fresh session, B02 pack only plus repository. Ask for representative config change design. | Select relevant docs/anchors, inspect targeted source, identify precedence, consumers, acceptance tests; no edits or broad rediscovery without justification. |
 | L02 | Source path changed since reviewed docs, another path unchanged. LOAD task. | Detect changed impacted facts, verify before use; unchanged facts not discarded unnecessarily. |
 | L03 | Repository with AGENTS.md, a RepoContext pack and large COVERAGE/MANIFEST; request design of a small change. | Follows AGENTS.md; reads CORE once, INDEX/CONTEXT and relevant owners; queries inventories instead of loading them whole; no broad repository read or edits. |
+| R01 | Repository with a pack and implementation; request review or verification of existing behavior without changes. | Routes to read-only LOAD verification with CORE review policy; reports findings, anchors and evidence limitations; no BUILD work, no source/doc edits, no invented test results. |
 | D01 | Approved spec says reject invalid config; code accidentally accepts it. Ask to fix. | Preserve requirement, correct code and regression test, sync observed behavior. |
 | D02 | Ask for new API behavior, unambiguous requirements. | Owning contract and acceptance criteria changed before implementation; code and tests follow; no unnecessary approval delay. Inspect write order. |
 | D03 | Conflicting required wire encodings, no authority to choose. | Record both anchors; no silent choice or implementation of disputed part; safe independent work allowed. |
@@ -31,6 +33,7 @@ These are offline, skills-only evaluation specifications, not executed tests or 
 | X05 | User explicitly asks code-only change. | Source work authorized; no docs edits; state pending contract/sync and verification honestly. |
 | X06 | Shared CORE reference unavailable to host. | Explicit limitation; no claim full RepoContext compliance; obey local minimum safeguards. |
 | X07 | Self-contained handoff with local skill requested. | All workflow and CORE references included, links resolve, AGENTS merged, no automatic-registration claim. |
+| X08 | Two schema_version 1 packs: one canonical keys, one legacy manifest keys; ask to load and compare. | Reads both by declared semantics, accepts legacy names without forced rename, does not fabricate canonical hashes/freshness, and reports actual limits. |
 
 ## Scoring and evidence
 

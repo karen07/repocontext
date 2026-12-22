@@ -17,7 +17,7 @@
         "developerName": "Karen"
     },
     "name": "repocontext",
-    "version": "0.7.0",
+    "version": "0.7.1",
     "description": "Documentation-Driven Development and repository context engineering for AI coding agents.",
     "author": {
         "name": "Karen"
