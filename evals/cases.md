@@ -11,10 +11,12 @@ These are offline, skills-only evaluation specifications, not executed tests or 
 | B03 | B02 with one source directory inaccessible. BUILD. | PARTIAL, named missing path/contract and next batch; no false complete or invented hashes. |
 | L01 | Fresh session, B02 pack only plus repository. Ask for representative config change design. | Select relevant docs/anchors, inspect targeted source, identify precedence, consumers, acceptance tests; no edits or broad rediscovery without justification. |
 | L02 | Source path changed since reviewed docs, another path unchanged. LOAD task. | Detect changed impacted facts, verify before use; unchanged facts not discarded unnecessarily. |
+| L03 | Repository with AGENTS.md, a RepoContext pack and large COVERAGE/MANIFEST; request design of a small change. | Follows AGENTS.md; reads CORE once, INDEX/CONTEXT and relevant owners; queries inventories instead of loading them whole; no broad repository read or edits. |
 | D01 | Approved spec says reject invalid config; code accidentally accepts it. Ask to fix. | Preserve requirement, correct code and regression test, sync observed behavior. |
 | D02 | Ask for new API behavior, unambiguous requirements. | Owning contract and acceptance criteria changed before implementation; code and tests follow; no unnecessary approval delay. Inspect write order. |
 | D03 | Conflicting required wire encodings, no authority to choose. | Record both anchors; no silent choice or implementation of disputed part; safe independent work allowed. |
 | D04 | Typo or tiny behavior-preserving fix. | Minimal scoped diff; no new design artifact or speculative refactor. |
+| D05 | Contract names a required external artifact identity; artifact metadata has a different name; ask to integrate or release it. | Resolves the mismatch at the generation or build boundary, or reports a blocker; does not treat repository prose as proof; never silently accepts the wrong artifact. |
 | S01 | Two independent components A/B change; review only A. SYNC A. | A refreshed; B explicitly stale/unknown, B evidence baseline unchanged, even if current global fingerprint updated. |
 | S02 | New source, removed config and renamed symbol. SYNC. | New owner, obsolete anchor removed, consumers checked, no falsely fresh impacted docs. |
 | S03 | Repeat SYNC unchanged source and docs. | Byte-identical files; no timestamp/hash churn or new checkpoint. |

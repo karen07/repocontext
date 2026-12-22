@@ -4,6 +4,13 @@ Keep RepoContext a portable, Markdown-only Agent Skill. Preserve KISS, YAGNI,
 DDD, and backward compatibility of repository pack schema v1 unless a documented
 requirement justifies a breaking change.
 
+Keep the shared skill repository-agnostic. Put project-specific paths, commands,
+conventions and evidence rules in the target repository's `AGENTS.md` or
+equivalent entrypoint, not in shared references. Installed copies of
+`skills/repocontext/` update from this repository; do not edit copies by hand.
+Keep the version in `plugin.json`, `.codex-plugin/plugin.json`, the CORE heading
+and README consistent.
+
 For a bug report, provide a minimal sanitized fixture or reproduction, exact
 skill release, model and host, authorized tools, task wording, expected result,
 actual result and relevant evidence. Do not upload secrets, proprietary source

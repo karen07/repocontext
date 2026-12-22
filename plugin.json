@@ -1,7 +1,7 @@
 {
     "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
     "name": "repocontext",
-    "version": "0.6.0",
+    "version": "0.7.0",
     "description": "Documentation-Driven Development and repository context engineering for AI coding agents.",
     "author": {
         "name": "Karen"

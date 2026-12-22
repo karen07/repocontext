@@ -1,18 +1,40 @@
 ---
 name: repocontext
-description: Documentation-Driven Development for software repositories. Build or repair evidence-backed development contracts, load task-specific context, design changes docs-first, verify and synchronize code and documentation, or checkpoint work for a new session. Use for repository onboarding, context recovery, contract-driven implementation and documentation drift.
+description: >-
+  Documentation-Driven Development (DDD) for software repositories. Build or
+  repair evidence-backed development contracts, load task-specific context,
+  design changes docs-first, verify and synchronize code and documentation, or
+  checkpoint work for a new session. Use for repository onboarding, context
+  recovery, contract-driven implementation and documentation drift; applies
+  KISS, YAGNI and risk-driven design.
 ---
 
 # RepoContext
 
-DDD means Documentation-Driven Development, not Domain-Driven Design. Preserve
-verified repository knowledge, not conversations. Keep the requested scope,
-prefer the simplest sufficient solution, and distinguish approved requirements
-from observed implementation and actual test results.
+DDD means Documentation-Driven Development, not Domain-Driven Design. Accepted
+documentation defines intended behavior; source shows implementation; tests and
+runtime results are evidence. Preserve verified repository knowledge, not
+conversations. Keep the requested scope, prefer the simplest sufficient solution
+(KISS), avoid speculative functionality, dependencies, abstractions and
+optimization (YAGNI), and size complexity to real requirements, invariants and
+acceptable residual risk.
 
-Read [CORE](references/CORE.md) first. It defines authority, safety, evidence,
-workflow gates, freshness, pack schema and completion rules. Resolve relative
-links from the file containing the link. Then read only the applicable workflow:
+## Project integration
+
+Follow the repository's `AGENTS.md` or equivalent project entrypoint when
+present. Project-specific paths, commands, conventions and evidence rules live
+there; this shared skill stays repository-agnostic.
+
+Read [CORE](references/CORE.md) once for the session. It defines authority,
+safety, evidence, workflow gates, freshness, pack schema and completion rules.
+Resolve relative links from the file containing the link. When the repository
+has a RepoContext pack, read `docs/repocontext/INDEX.md` and `CONTEXT.md` next,
+then load only the component owners needed for the task. Query large inventories
+such as `MANIFEST.json` and `COVERAGE.md` for the relevant entry or owner instead
+of loading them whole. Reuse unchanged references within the session; inspect
+source and tests at point of change.
+
+Read only the applicable workflow:
 
 | Request | Workflow |
 |---|---|
